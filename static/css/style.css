@@ -1,0 +1,165 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Page Background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card Container */
+.auth-card {
+    background: #ffffff;
+    width: 380px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3c72;
+}
+
+/* Form Inputs */
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.auth-card input:focus {
+    border-color: #4482ec;
+    outline: none;
+    box-shadow: 0 0 5px rgba(42,82,152,0.4);
+}
+
+/* Button */
+.auth-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.auth-btn:hover {
+    background: #1e3c72;
+}
+
+/* Link Text */
+.auth-switch {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.auth-switch a {
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.auth-card input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #f5f7fa;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.auth-card input:focus {
+    background-color: #ffffff;
+    border-color: #2a5298;
+    box-shadow: 0 0 8px rgba(42,82,152,0.3);
+}
+
+
+.form-group {
+    position: relative;
+}
+
+.form-group i {
+    position: absolute;
+    left: 12px;       /* space from left edge */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 16px;
+    pointer-events: none; /* so icon doesn’t block typing */
+}
+
+.form-group input {
+    padding-left: 35px;  /* space for the icon */
+}
+
+
+.form-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.form-group i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 14px 14px 14px 40px; /* space for icon */
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #f5f7fa;
+    font-size: 14px;
+}
+
+.form-group select:focus {
+    background-color: #ffffff;
+    border-color: #2a5298;
+    box-shadow: 0 0 8px rgba(42,82,152,0.3);
+    outline: none;
+}
